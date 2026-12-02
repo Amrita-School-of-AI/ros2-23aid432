@@ -1,0 +1,24 @@
+# docker compose up --build      first time (builds the image, about 6 GB)
+# docker compose up              afterwards
+# then open http://localhost:6080/vnc.html
+#
+# Your workspace lives on the host in ./ros2_ws (next to this file) and appears
+# in the container as /home/ubuntu/ros2_ws, so your code survives the container.
+
+services:
+  ros2:
+    build:
+      context: .
+    image: ros2-labs:jazzy
+    container_name: ros2-labs
+    # Published on this machine only: the desktop has no password.
+    ports:
+      - "127.0.0.1:6080:6080"
+    # Gazebo and RViz need more shared memory than Docker's 64 MB default.
+    shm_size: "2gb"
+    environment:
+      - ROS_DOMAIN_ID=${ROS_DOMAIN_ID:-0}
+      - VNC_GEOMETRY=${VNC_GEOMETRY:-1600x900}
+    volumes:
+      - ./ros2_ws:/home/ubuntu/ros2_ws
+    restart: "no"

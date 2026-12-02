@@ -1,0 +1,46 @@
+# The complete apt package set for the 23AID432 labs on Ubuntu 24.04 with ROS 2 Jazzy.
+# This is the single list: install-ubuntu.sh and the Dockerfile both read it, and
+# pixi.toml mirrors it under conda names. One package per line; '#' starts a comment.
+# Every name was checked against the Jazzy apt index for Ubuntu 24.04 (noble).
+
+# Base: ROS 2 desktop (rclpy, rclcpp, RViz, rqt, turtlesim, teleop_twist_keyboard,
+# demo nodes) and the build tools (colcon, rosdep, vcstool). Labs 1 to 4 and 6 to 8.
+ros-jazzy-desktop
+ros-dev-tools
+python3-pytest
+
+# Frames, URDF and xacro. Lab 9.
+ros-jazzy-tf2-tools
+ros-jazzy-rqt-tf-tree
+ros-jazzy-turtle-tf2-py
+ros-jazzy-xacro
+ros-jazzy-joint-state-publisher-gui
+ros-jazzy-urdf-tutorial
+
+# Recording and testing. L19, Lab 15.
+ros-jazzy-rosbag2-storage-mcap
+ros-jazzy-launch-testing-ros
+
+# Gazebo Harmonic and the ROS 2 bridge, and the TurtleBot 3 model Nav2 uses.
+# Labs 5 and 11 to 13. Gazebo Harmonic arrives through the gz-*-vendor packages.
+ros-jazzy-ros-gz
+ros-jazzy-nav2-minimal-tb3-sim
+
+# Mapping and navigation. Lab 12. navigation2 includes nav2_simple_commander
+# and nav2_map_server.
+ros-jazzy-navigation2
+ros-jazzy-nav2-bringup
+ros-jazzy-slam-toolbox
+
+# Cameras and OpenCV. Lab 13.
+ros-jazzy-cv-bridge
+ros-jazzy-rqt-image-view
+python3-opencv
+
+# Manipulation: MoveIt 2, the Panda demo with mock hardware, ros2_control with its
+# CLI and controllers, and the pymoveit2 Python interface. Lab 14.
+ros-jazzy-moveit
+ros-jazzy-moveit-resources-panda-moveit-config
+ros-jazzy-ros2-control
+ros-jazzy-ros2-controllers
+ros-jazzy-pymoveit2

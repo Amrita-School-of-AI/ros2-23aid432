@@ -1,0 +1,74 @@
+# ROS 2 Jazzy for the 23AID432 labs on macOS and Windows, through RoboStack.
+#
+#   pixi install        create the environment (several GB, first time only)
+#   pixi shell          open a shell with ROS 2 active; run ros2, colcon, rviz2 there
+#   pixi run build      colcon build of the workspace in this folder
+#
+# This list mirrors ros-packages.txt under conda names. Packages that RoboStack
+# does not carry are listed in README.md with what to do instead.
+
+[workspace]
+name = "ros2-labs"
+channels = ["robostack-jazzy", "conda-forge"]
+platforms = ["linux-64", "osx-64", "osx-arm64", "win-64"]
+
+[system-requirements]
+macos = "14.0"
+
+[dependencies]
+python = "*"
+compilers = "*"
+cmake = "*"
+pkg-config = "*"
+make = "*"
+ninja = "*"
+rosdep = "*"
+colcon-common-extensions = "*"
+pytest = "*"
+opencv = "*"
+# Base
+ros-jazzy-desktop = "*"
+# Frames, URDF and xacro (Lab 9)
+ros-jazzy-tf2-tools = "*"
+ros-jazzy-turtle-tf2-py = "*"
+ros-jazzy-xacro = "*"
+ros-jazzy-joint-state-publisher-gui = "*"
+ros-jazzy-urdf-tutorial = "*"
+# Recording and testing
+ros-jazzy-rosbag2-storage-mcap = "*"
+ros-jazzy-launch-testing-ros = "*"
+# Gazebo Harmonic, the bridge and the TurtleBot 3 model (Labs 5, 11 to 13)
+ros-jazzy-ros-gz = "*"
+ros-jazzy-nav2-minimal-tb3-sim = "*"
+# Mapping and navigation (Lab 12)
+ros-jazzy-navigation2 = "*"
+ros-jazzy-nav2-bringup = "*"
+ros-jazzy-slam-toolbox = "*"
+# Cameras (Lab 13)
+ros-jazzy-cv-bridge = "*"
+ros-jazzy-rqt-image-view = "*"
+# Manipulation (Lab 14). pymoveit2 is not on RoboStack; it comes from PyPI below.
+ros-jazzy-moveit = "*"
+ros-jazzy-moveit-resources-panda-moveit-config = "*"
+ros-jazzy-ros2-control = "*"
+ros-jazzy-ros2-controllers = "*"
+
+# rqt_tf_tree has no Windows build on RoboStack.
+[target.linux-64.dependencies]
+ros-jazzy-rqt-tf-tree = "*"
+libgl-devel = "*"
+
+[target.osx.dependencies]
+ros-jazzy-rqt-tf-tree = "*"
+
+[target.win-64.dependencies]
+vs2022_win-64 = "*"
+
+[pypi-dependencies]
+pymoveit2 = "*"
+
+[tasks]
+build = "colcon build --symlink-install"
+
+[target.win-64.tasks]
+build = "colcon build --merge-install"
