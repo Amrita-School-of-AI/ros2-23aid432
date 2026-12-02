@@ -141,6 +141,8 @@ add_line() {
 }
 add_line "source /opt/ros/jazzy/setup.bash"
 add_line "source /usr/share/colcon_argcomplete/hook/colcon-argcomplete.bash"
+# Keep ROS 2 discovery on this laptop: fifty laptops share the classroom Wi-Fi.
+add_line "export ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST"
 if [[ -n "$DOMAIN_ID" ]]; then
     if grep -q '^export ROS_DOMAIN_ID=' "$HOME/.bashrc" 2>/dev/null; then
         echo "    + replace ROS_DOMAIN_ID in ~/.bashrc with $DOMAIN_ID"

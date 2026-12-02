@@ -23,16 +23,16 @@ week-by-week plan, the marks breakdown and the policies.
 | Document | Size |
 |---|---|
 | [books and references](handbook/books-and-references.pdf) | 345 KB |
-| [course handbook](handbook/course-handbook.pdf) | 672 KB |
+| [course handbook](handbook/course-handbook.pdf) | 685 KB |
 | [course plan](handbook/course-plan.pdf) | 415 KB |
-| [ros2 setup guide](handbook/ros2-setup-guide.pdf) | 1185 KB |
-| [student guide](handbook/student-guide.pdf) | 830 KB |
+| [ros2 setup guide](handbook/ros2-setup-guide.pdf) | 1208 KB |
+| [student guide](handbook/student-guide.pdf) | 833 KB |
 
 ### Notes
 
 | Document | Size |
 |---|---|
-| [unit1 introduction to ros2](notes/unit1-introduction-to-ros2.pdf) | 9329 KB |
+| [unit1 introduction to ros2](notes/unit1-introduction-to-ros2.pdf) | 9346 KB |
 
 ### Slide decks
 
@@ -45,8 +45,8 @@ week-by-week plan, the marks breakdown and the policies.
 
 | Document | Size |
 |---|---|
-| [lab01 environment and cli](labs/lab01-environment-and-cli.pdf) | 536 KB |
-| [lab02 first package and node](labs/lab02-first-package-and-node.pdf) | 544 KB |
+| [lab01 environment and cli](labs/lab01-environment-and-cli.pdf) | 545 KB |
+| [lab02 first package and node](labs/lab02-first-package-and-node.pdf) | 545 KB |
 
 ### Coding exercises
 

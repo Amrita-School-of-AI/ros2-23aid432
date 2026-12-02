@@ -1,8 +1,10 @@
 # Setting up ROS 2 Jazzy for the labs
 
-Every lab runs on **ROS 2 Jazzy** with **Gazebo Harmonic**. The lab PCs already have
-everything installed. Use this guide to set up your own machine so that you can
-finish a lab at home or catch up on one you missed.
+Every lab runs on **ROS 2 Jazzy** with **Gazebo Harmonic**, on your own laptop: there
+are no lab PCs. The step-by-step guide for every kind of laptop (native Ubuntu or
+dual boot, WSL 2, VirtualBox, UTM on a Mac) is `handbook/ros2-setup-guide.pdf`. This
+folder holds the files for a scripted install and two more routes (Docker and
+RoboStack).
 
 | Your machine | Route | Files |
 |---|---|---|
@@ -116,25 +118,24 @@ ros2 launch moveit_resources_panda_moveit_config demo.launch.py   # RViz with th
 
 | Route | Missing or different |
 |---|---|
-| A, native Ubuntu 24.04 | Nothing. This is the reference setup used on the lab PCs. |
+| A, native Ubuntu 24.04 | Nothing. This is the reference setup. |
 | B, Docker | Nothing is missing from the package list. Graphics are software-rendered, so Gazebo runs slower (expect a real-time factor of 0.3 to 0.8, and a slow camera in Lab 13). The image is amd64 only: on Apple silicon it runs under emulation and is too slow for Gazebo, so use route C there. |
 | C, RoboStack | `pymoveit2` is not packaged by RoboStack; `pixi.toml` installs it from PyPI instead. `rqt_tf_tree` has no Windows build: use `ros2 run tf2_tools view_frames`. On macOS the Gazebo window must be started separately (above). Gazebo on native Windows is the least tested combination: if it fails, use WSL 2. |
 
-## The domain ID
+## Keep ROS 2 on your own laptop
 
-ROS 2 nodes find each other by multicast on the local network. Two machines with the
-same `ROS_DOMAIN_ID` on the same network see each other's topics, which on a lab
-network of 60 PCs means driving someone else's turtle. Each lab bench has its own ID,
-equal to the bench number, and the lab PCs set it for you (`echo $ROS_DOMAIN_ID`
-shows it). If you bring your own laptop to the lab, set it to your bench number once:
+ROS 2 nodes find each other by multicast on the local network. Two laptops with the
+same `ROS_DOMAIN_ID` on the same Wi-Fi see each other's topics, which in a classroom
+of fifty laptops means driving someone else's turtle. Every laptop in this course
+limits discovery to itself (`install-ubuntu.sh` adds this line for you):
 
 ```bash
-echo "export ROS_DOMAIN_ID=<your bench number>" >> ~/.bashrc
+echo "export ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST" >> ~/.bashrc
 ```
 
-At home this does not matter, and Docker containers are isolated anyway. If you want
-your laptop to ignore every other machine, add
-`export ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST` to `~/.bashrc` as well.
+Docker containers are isolated anyway. A project team that needs to share topics
+between its own laptops agrees on one `ROS_DOMAIN_ID` and sets the range to `SUBNET`
+in those terminals only.
 
 ## When something goes wrong
 
@@ -143,6 +144,6 @@ your laptop to ignore every other machine, add
 | `ros2: command not found` | Open a new terminal, or `source /opt/ros/jazzy/setup.bash`. |
 | `Package 'course_bringup' not found` | `source ~/ros2_ws/install/setup.bash` in this terminal. |
 | Gazebo window is black or crashes at start (VMs, old laptops) | `export LIBGL_ALWAYS_SOFTWARE=1` and launch again. |
-| You see topics you did not create | Your `ROS_DOMAIN_ID` is not set, or is shared with a neighbour. |
+| You see topics you did not create | `ROS_AUTOMATIC_DISCOVERY_RANGE` is not `LOCALHOST` in this terminal. |
 | `docker compose up` says port 6080 is in use | Another container is running: `docker ps`, then `docker stop <name>`. |
 | Files in `ros2_ws` are owned by root (Docker on Linux) | You started compose before creating `ros2_ws`; `sudo chown -R $USER ros2_ws`. |
