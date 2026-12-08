@@ -42,7 +42,7 @@ week-by-week plan, the marks breakdown and the policies.
 
 | Document | Size |
 |---|---|
-| [r01 architecture and setup](slides/r01-architecture-and-setup.pdf) | 470 KB |
+| [r01 architecture and setup](slides/r01-architecture-and-setup.pdf) | 456 KB |
 | [r02 packages and cli](slides/r02-packages-and-cli.pdf) | 397 KB |
 | [r03 topics and messages](slides/r03-topics-and-messages.pdf) | 464 KB |
 | [r04 services and cpp](slides/r04-services-and-cpp.pdf) | 473 KB |
