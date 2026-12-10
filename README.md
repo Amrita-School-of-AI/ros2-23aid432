@@ -62,7 +62,7 @@ week-by-week plan, the marks breakdown and the policies.
 
 | Document | Size |
 |---|---|
-| [lab01 environment and cli](labs/lab01-environment-and-cli.pdf) | 545 KB |
+| [lab01 environment and cli](labs/lab01-environment-and-cli.pdf) | 569 KB |
 | [lab02 first package and node](labs/lab02-first-package-and-node.pdf) | 545 KB |
 | [lab03 talker listener turtle](labs/lab03-talker-listener-turtle.pdf) | 783 KB |
 | [lab04 services and interfaces](labs/lab04-services-and-interfaces.pdf) | 850 KB |
