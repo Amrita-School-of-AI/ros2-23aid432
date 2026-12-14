@@ -34,9 +34,9 @@ week-by-week plan, the marks breakdown and the policies.
 
 | Document | Size |
 |---|---|
-| [unit1 introduction to ros2](notes/unit1-introduction-to-ros2.pdf) | 9346 KB |
-| [unit2 advanced ros2](notes/unit2-advanced-ros2.pdf) | 8919 KB |
-| [unit3 mobile and industrial robotics](notes/unit3-mobile-and-industrial-robotics.pdf) | 8238 KB |
+| [unit1 introduction to ros2](notes/unit1-introduction-to-ros2.pdf) | 9360 KB |
+| [unit2 advanced ros2](notes/unit2-advanced-ros2.pdf) | 8925 KB |
+| [unit3 mobile and industrial robotics](notes/unit3-mobile-and-industrial-robotics.pdf) | 8243 KB |
 
 ### Slide decks
 
@@ -73,7 +73,7 @@ week-by-week plan, the marks breakdown and the policies.
 | [lab09 frames you can see](labs/lab09-frames-you-can-see.pdf) | 976 KB |
 | [lab10 project first review](labs/lab10-project-first-review.pdf) | 279 KB |
 | [lab11 bump and go](labs/lab11-bump-and-go.pdf) | 655 KB |
-| [lab12 map and navigate](labs/lab12-map-and-navigate.pdf) | 628 KB |
+| [lab12 map and navigate](labs/lab12-map-and-navigate.pdf) | 634 KB |
 | [lab13 see it follow it](labs/lab13-see-it-follow-it.pdf) | 633 KB |
 | [lab14 pick and place](labs/lab14-pick-and-place.pdf) | 681 KB |
 | [lab15 project integration](labs/lab15-project-integration.pdf) | 397 KB |
