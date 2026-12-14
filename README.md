@@ -25,8 +25,8 @@ week-by-week plan, the marks breakdown and the policies.
 | Document | Size |
 |---|---|
 | [books and references](handbook/books-and-references.pdf) | 345 KB |
-| [course handbook](handbook/course-handbook.pdf) | 685 KB |
-| [course plan](handbook/course-plan.pdf) | 415 KB |
+| [course handbook](handbook/course-handbook.pdf) | 684 KB |
+| [course plan](handbook/course-plan.pdf) | 413 KB |
 | [ros2 setup guide](handbook/ros2-setup-guide.pdf) | 1208 KB |
 | [student guide](handbook/student-guide.pdf) | 833 KB |
 
