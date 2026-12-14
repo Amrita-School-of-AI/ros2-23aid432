@@ -143,6 +143,11 @@ add_line "source /opt/ros/jazzy/setup.bash"
 add_line "source /usr/share/colcon_argcomplete/hook/colcon-argcomplete.bash"
 # Keep ROS 2 discovery on this laptop: fifty laptops share the classroom Wi-Fi.
 add_line "export ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST"
+# rosdep knows Ubuntu by name only: on Linux Mint or Pop!_OS it stops with
+# "Unsupported OS". Tell it this system is Ubuntu 24.04.
+if [[ "${ID:-}" != "ubuntu" ]]; then
+    add_line "export ROS_OS_OVERRIDE=ubuntu:24.04:noble"
+fi
 if [[ -n "$DOMAIN_ID" ]]; then
     if grep -q '^export ROS_DOMAIN_ID=' "$HOME/.bashrc" 2>/dev/null; then
         echo "    + replace ROS_DOMAIN_ID in ~/.bashrc with $DOMAIN_ID"

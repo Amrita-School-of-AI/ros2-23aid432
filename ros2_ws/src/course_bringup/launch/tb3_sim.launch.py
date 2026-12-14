@@ -71,7 +71,7 @@ def world_file(choice, tb3_dir, course_dir):
     """Return a path to a plain SDF world for the chosen name or path."""
     named = {
         'sandbox': os.path.join(tb3_dir, 'worlds', 'tb3_sandbox.sdf.xacro'),
-        'empty': os.path.join(tb3_dir, 'worlds', 'tb3_empty_world.sdf.xacro'),
+        'empty': os.path.join(course_dir, 'worlds', 'empty.sdf'),
         'colour': os.path.join(course_dir, 'worlds', 'colour_targets.sdf'),
     }
     path = named.get(choice, choice)

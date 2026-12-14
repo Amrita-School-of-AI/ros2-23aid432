@@ -11,7 +11,7 @@ RoboStack).
 | Ubuntu 24.04 (or Linux Mint 22, Pop!_OS 24.04) | A: native install | `install-ubuntu.sh`, `ros-packages.txt` |
 | Windows 10 or 11 | A inside WSL 2 (preferred), or B | as for A, or `Dockerfile`, `compose.yaml` |
 | Intel Mac, or any other Linux | B: Docker with a browser desktop | `Dockerfile`, `compose.yaml`, `start-desktop.sh` |
-| Apple-silicon Mac (M1 to M4) | C: RoboStack with pixi | `pixi.toml` |
+| Apple-silicon Mac (M1 to M4) | UTM virtual machine with Ubuntu 24.04, then A (setup guide, Route 4); C until week 5 | as for A; `pixi.toml` for C |
 
 `ros-packages.txt` is the one list of packages the labs need. Route A installs it
 with apt, route B installs the same list inside the image, and `pixi.toml` mirrors it
@@ -59,6 +59,9 @@ machine only. The window size is set by `VNC_GEOMETRY` (default `1600x900`):
 `VNC_GEOMETRY=1920x1080 docker compose up`.
 
 ## Route C: RoboStack with pixi (macOS, or Windows without WSL)
+
+On a Mac this route covers the first four weeks. Gazebo support is partial, so move to a
+UTM virtual machine (setup guide, Route 4) before week 5.
 
 Install pixi (<https://pixi.sh>): on macOS `curl -fsSL https://pixi.sh/install.sh | bash`,
 on Windows `winget install prefix-dev.pixi`. On Windows also install Visual Studio
@@ -119,7 +122,7 @@ ros2 launch moveit_resources_panda_moveit_config demo.launch.py   # RViz with th
 | Route | Missing or different |
 |---|---|
 | A, native Ubuntu 24.04 | Nothing. This is the reference setup. |
-| B, Docker | Nothing is missing from the package list. Graphics are software-rendered, so Gazebo runs slower (expect a real-time factor of 0.3 to 0.8, and a slow camera in Lab 13). The image is amd64 only: on Apple silicon it runs under emulation and is too slow for Gazebo, so use route C there. |
+| B, Docker | Nothing is missing from the package list. Graphics are software-rendered, so Gazebo runs slower (expect a real-time factor of 0.3 to 0.8, and a slow camera in Lab 13). The image is amd64 only: on Apple silicon it runs under emulation and is too slow for Gazebo, so use a UTM virtual machine there (setup guide, Route 4). |
 | C, RoboStack | `pymoveit2` is not packaged by RoboStack; `pixi.toml` installs it from PyPI instead. `rqt_tf_tree` has no Windows build: use `ros2 run tf2_tools view_frames`. On macOS the Gazebo window must be started separately (above). Gazebo on native Windows is the least tested combination: if it fails, use WSL 2. |
 
 ## Keep ROS 2 on your own laptop

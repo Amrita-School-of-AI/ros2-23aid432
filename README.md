@@ -64,18 +64,18 @@ week-by-week plan, the marks breakdown and the policies.
 |---|---|
 | [lab01 environment and cli](labs/lab01-environment-and-cli.pdf) | 569 KB |
 | [lab02 first package and node](labs/lab02-first-package-and-node.pdf) | 545 KB |
-| [lab03 talker listener turtle](labs/lab03-talker-listener-turtle.pdf) | 783 KB |
+| [lab03 talker listener turtle](labs/lab03-talker-listener-turtle.pdf) | 785 KB |
 | [lab04 services and interfaces](labs/lab04-services-and-interfaces.pdf) | 850 KB |
 | [lab05 drive a simulated robot](labs/lab05-drive-a-simulated-robot.pdf) | 912 KB |
-| [lab06 qos experiments](labs/lab06-qos-experiments.pdf) | 843 KB |
+| [lab06 qos experiments](labs/lab06-qos-experiments.pdf) | 844 KB |
 | [lab07 launch and parameters](labs/lab07-launch-and-parameters.pdf) | 724 KB |
-| [lab08 action rotate to heading](labs/lab08-action-rotate-to-heading.pdf) | 823 KB |
-| [lab09 frames you can see](labs/lab09-frames-you-can-see.pdf) | 969 KB |
+| [lab08 action rotate to heading](labs/lab08-action-rotate-to-heading.pdf) | 835 KB |
+| [lab09 frames you can see](labs/lab09-frames-you-can-see.pdf) | 976 KB |
 | [lab10 project first review](labs/lab10-project-first-review.pdf) | 279 KB |
-| [lab11 bump and go](labs/lab11-bump-and-go.pdf) | 649 KB |
-| [lab12 map and navigate](labs/lab12-map-and-navigate.pdf) | 619 KB |
+| [lab11 bump and go](labs/lab11-bump-and-go.pdf) | 655 KB |
+| [lab12 map and navigate](labs/lab12-map-and-navigate.pdf) | 628 KB |
 | [lab13 see it follow it](labs/lab13-see-it-follow-it.pdf) | 633 KB |
-| [lab14 pick and place](labs/lab14-pick-and-place.pdf) | 676 KB |
+| [lab14 pick and place](labs/lab14-pick-and-place.pdf) | 681 KB |
 | [lab15 project integration](labs/lab15-project-integration.pdf) | 397 KB |
 
 ### Coding exercises
